@@ -46,3 +46,15 @@ Repositório de **Robótica Educacional com Arduino**, utilizado como material d
 ---
 
 <p align="center"><i>Material didático desenvolvido como Professor de Programação, Informática e Robótica.</i></p>
+
+---
+
+## ⭐ Gostou do projeto?
+
+Se este material te ajudou, deixe uma estrela — isso ajuda outros professores e estudantes a encontrarem o repositório.
+
+### 🔗 Outros projetos relacionados
+
+📟 [Micro:bit Projetos](https://github.com/Eduardo00073/microbit-projetos) — projetos e códigos em MicroPython e MakeCode para BBC micro:bit.
+
+🖥️ [C — Algoritmos](https://github.com/Eduardo00073/c-algoritmos) — algoritmos e exercícios em C, do básico ao avançado.
